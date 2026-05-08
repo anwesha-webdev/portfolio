@@ -1,11 +1,25 @@
-# Personal Portfolio Website
+# CODSOFT Internship Tasks
 
-This is my personal portfolio website created using HTML and CSS.
+This repository contains the projects completed as part of the CODSOFT Tech Internship.
 
-The website includes:
+## 🚀 Task 1: Personal Portfolio Website
+
+A responsive personal portfolio website built using HTML and CSS.
+
+### ✨ Features
+- Clean and modern UI
+- Responsive design
 - About Me section
-- Skills section
 - Projects section
 - Contact section
+- "Hire Me" button
 
-This project helped me improve my frontend web development skills and understand website deployment using GitHub Pages.
+### 🛠️ Technologies Used
+- HTML
+- CSS
+
+### 🔗 Live Demo
+https://trinethra-app.onrender.com
+
+## 📌 Author
+Anwesha Bhattacharjee
