@@ -1,7 +1,3 @@
-# CODSOFT Internship Tasks
-
-This repository contains the projects completed as part of the CODSOFT Tech Internship.
-
 ## 🚀 Task 1: Personal Portfolio Website
 
 A responsive personal portfolio website built using HTML and CSS.
